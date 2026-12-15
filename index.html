@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Crafting Visual Stories Through Design</title>
+<meta name="claude:search" content="One-page creative portfolio for a visual designer and motion editor, with an anime wheat-field sky as the page background and links to YouTube, X and pixiv. Visitors read the About Me section, then scroll through stacked glass panels showing a social media carousel design (Akita), the instrumental From Distance, and an MMD/Blender animation. Elegant glassmorphism style in red and white, similar to a designer portfolio.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&amp;family=DM+Sans:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bgimg" aria-hidden="true"></div>
+<div class="orbs" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<nav><ul id="nav">
+  <li><a href="#home" class="on">Home</a></li>
+  <li><a href="#tentang">About</a></li>
+  <li><a href="#carousel">Carousel</a></li>
+  <li><a href="#musik">Music</a></li>
+  <li><a href="#animasi">Animation</a></li>
+</ul></nav>
+
+<main>
+<header class="hero" id="home"><div class="wrap">
+  <h1><span>Crafting</span><span>Visual Stories</span><span>Through Design</span></h1>
+  <p>Welcome to the creative space of あ_san. Explore selected projects across social media carousels, poster designs, and motion video edits.</p>
+  <div class="btns"><a class="btn main" href="#carousel">View Projects</a><a class="btn" href="#tentang">About Me</a></div>
+  <div class="hint">Scroll to explore the selected work.</div>
+</div></header>
+
+<section id="tentang" class="wrap panel glass" data-bg>
+  <div>
+    
+    <div>
+      <p class="eye">About Me</p>
+      <h2>Designing with clarity and intent.</h2>
+      <p class="lead">I design digital visual content for social media brands and online creators, from multi-slide carousels and character posters to information banners and dynamic motion edits. Each project is an opportunity to apply clean typography, balanced layouts, and considered color palettes so that ideas are communicated clearly and memorably. I remain committed to continuous learning and experimentation, bringing fresh visual perspectives to every piece of work.</p>
+      <ul class="tags"><li>Social Media Carousels</li><li>Character Posters</li><li>Info Banners</li><li>Motion Edits</li><li>Typography</li><li>Layout &amp; Color</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="carousel" class="wrap panel glass" data-bg>
+  <div class="cols">
+    <div>
+      <p class="eye">Selected Work 01</p>
+      <h2>Carousel Design</h2>
+      <p class="lead">Social media carousel such as Akita. A cohesive visual system built around a confident focal point, generous white space, and a focused red palette, designed to guide the viewer smoothly from slide to slide. Click the image to enlarge.</p>
+      <ul class="tags"><li>Carousel</li><li>Social Media</li><li>Visual Identity</li></ul>
+    </div>
+    <button class="poster" id="pbtn" aria-label="Enlarge Akita carousel artwork"><img id="pimg" src="assets/akita.png" alt="Akita carousel artwork: an anime character with long red hair smiling, wearing a red sweater and black shorts" loading="lazy"></button>
+  </div>
+</section>
+
+<section id="musik" class="wrap panel glass" data-bg>
+  <div class="cols">
+    <div>
+      <p class="eye">Selected Work 02</p>
+      <h2>From Distance</h2>
+      <p class="lead">An original instrumental composition exploring distance and longing through atmosphere and texture. Best experienced with headphones.</p>
+      <ul class="tags"><li>Instrumental</li><li>Music Production</li><li>Original</li></ul>
+    </div>
+    <div class="media"><video controls playsinline preload="metadata" src="assets/from_distance.mp4" aria-label="Instrumental From Distance"></video></div>
+  </div>
+</section>
+
+<section id="animasi" class="wrap panel glass last" data-bg>
+  <div class="cols">
+    <div>
+      <p class="eye">Selected Work 03</p>
+      <h2>Animation of MMD, Blender &amp; More</h2>
+      <p class="lead">3D animation produced with MMD, Blender, and complementary tools, with an emphasis on fluid motion, clear poses, and camera work that is easy to follow.</p>
+      <ul class="tags"><li>MMD</li><li>Blender</li><li>3D Animation</li></ul>
+    </div>
+    <div class="media"><video controls playsinline preload="metadata" src="assets/animation.mp4" aria-label="Animasi MMD"></video></div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <div class="social">
+    <a href="https://www.youtube.com/@%E3%81%82_san" target="_blank" rel="noopener noreferrer">YouTube</a>
+    <a href="https://x.com/A_san57" target="_blank" rel="noopener noreferrer">X</a>
+    <a href="https://www.pixiv.net/en/users/130232806" target="_blank" rel="noopener noreferrer">pixiv</a>
+  </div>
+  © 2026 あ_san. Crafted with care.
+</footer>
+</main>
+
+<dialog id="dlg"><img id="dimg" alt=""><button id="dx">Close</button></dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
